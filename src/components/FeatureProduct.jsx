@@ -46,9 +46,9 @@ const Wrapper = styled.section`
       top: 0;
       left: 0;
       height: 100%;
-      width:0%;
+      width: 0%;
       background-color: rgba(0, 0, 0, 0.5);
-      transition: all 0.2s linear
+      transition: all 0.2s linear;
       cursor: pointer;
     }
     &:hover :: after {
